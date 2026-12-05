@@ -10,9 +10,9 @@
 
 ### Блок-схема
 
-![Блок-схема](images/block_scheme.png)
+![Блок-схема](block_scheme.png)
 
-[Открыть блок-схему](images/block_scheme.png)
+[Открыть блок-схему](block_scheme.png)
 
 ## 2. Реализация программы
 
